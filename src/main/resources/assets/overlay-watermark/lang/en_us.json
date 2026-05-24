@@ -1,0 +1,8 @@
+{
+  "key.category.overlay-watermark": "Overlay Watermark",
+  "key.overlay-watermark.manage": "Open overlay manager",
+  "screen.overlay-watermark.title": "Overlay Manager",
+  "screen.overlay-watermark.tip.1": "Press the manage key or button to edit overlays.",
+  "screen.overlay-watermark.tip.2": "Drag png / jpg / gif files into the game window to add them.",
+  "screen.overlay-watermark.tip.3": "Right click overlay for movement, hotkey and remove options."
+}
